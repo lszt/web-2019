@@ -26,7 +26,7 @@ Wir zeigen dir, wie die Ausbildung aufgebaut ist, welche Voraussetzungen du mitb
 
 <!--**Samstag, 12.09.2026, 09:00 - 12:00 Uhr**-->
 
-**Samstag, 21.11.2026, 09:00 - 12:00 Uhr**
+<!--**Samstag, 21.11.2026, 09:00 - 12:00 Uhr**-->
 
 Treffpunkt: Vor dem Clubhaus, Flugplatz Lommis
 
