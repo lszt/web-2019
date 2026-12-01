@@ -1,7 +1,7 @@
 ---
 title: Infoanlass Flugschule
 date: '2026-09-01T08:40:00+02:00'
-draft: false
+draft: true
 image: /img/uploads/aquila_sunrise.jpeg
 positionx: 50
 positiony: 50
