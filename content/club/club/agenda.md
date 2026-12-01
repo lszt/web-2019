@@ -6,16 +6,6 @@ image: /img/uploads/ausbildung_luftaufnahme.jpg
 description: Alle Daten für unsere Kurse und Veranstaltungen findest Du in unserer Agenda.
 buttons: []
 ---
-### 21.11.2026 | 09:00 | Infoanlass Flugschule MFGT
-
-Flugplatz Lommis | [Info's](/flugschule/schritte-richtung-cockpit/infoabend/) | [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
-
-### 27.11.2026 | 18:30 | Fondueplausch MFGT
-
-Flugplatz Lommis | [Anmeldung](https://doodle.com/group-poll/participate/eZG5wy2a)
-
-<hr>
-
 ### 06. - 12.03.2027 | Schulungslager Biberach
 
 Flugplatz Biberach | [Info's](https://drive.google.com/file/d/1kqqfjItJ3j4bGleuN8giUi6oJV1SNfoB/view?usp=sharing)
@@ -35,6 +25,10 @@ Expedition Afrika – Marokko | [Anmeldung](https://xoyondo.com/dp/s6t8kr3p9f5ht
 ### 26.-27.06.2027 | Yes-Tag 2027
 
 Flugplatz Lommis | [Info's](https://drive.google.com/file/d/1ZAZSq9NEegtRcDHZZFocvhT_qhmWXALq/view?usp=sharing)
+
+### 28.-29.08.2027 | Open Days 2027
+
+Flugplatz Lommis
 
 ### 23.09. - 26.09.2027 | Fly-Away 2/2027
 
