@@ -34,4 +34,4 @@ Für weitere Informationen wende dich bitte an [André Heinzelmann](<mailto:andr
 
 [Download Infoflyer 2027](https://drive.google.com/file/d/1gpFGFb-JnmpcPB93FHWLGGHAz3Ty9XIz/view?usp=sharing)
 
-\> [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
+[Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
