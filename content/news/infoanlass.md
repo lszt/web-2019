@@ -1,12 +1,12 @@
 ---
 title: Infoanlass Flugschule
-date: '2026-09-01T08:40:00+02:00'
+date: '2026-12-27T02:00:00+01:00'
 draft: true
 image: /img/uploads/aquila_sunrise.jpeg
 positionx: 50
 positiony: 50
 description: >-
-  **Samstag, 21. November 2026, 09:00 - 12:00 Uhr**
+  **Samstag, 06. Februar 2027, 09:00 - 12:00 Uhr**
 
 
   Interessierst Du Dich für eine Ausbildung zum Privatpiloten und für eine
