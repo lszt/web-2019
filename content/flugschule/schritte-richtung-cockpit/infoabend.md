@@ -20,18 +20,18 @@ Wir zeigen dir, wie die Ausbildung aufgebaut ist, welche Voraussetzungen du mitb
 
 **Die nächsten Anlässe finden statt am:**
 
-<!--**Samstag, 07.02.2026, 09:00 - 12:00 Uhr**-->
+**Samstag, 06.02.2027, 09:00 - 12:00 Uhr**
 
-<!--**Samstag, 25.04.2026, 09:00 - 12:00 Uhr**-->
+**Samstag, 17.04.2027, 09:00 - 12:00 Uhr**
 
-<!--**Samstag, 12.09.2026, 09:00 - 12:00 Uhr**-->
+**Samstag, 04.09.2027, 09:00 - 12:00 Uhr**
 
-<!--**Samstag, 21.11.2026, 09:00 - 12:00 Uhr**-->
+**Samstag, 20.11.2027, 09:00 - 12:00 Uhr**
 
 Treffpunkt: Vor dem Clubhaus, Flugplatz Lommis
 
 Für weitere Informationen wende dich bitte an [André Heinzelmann](<mailto:andre.heinzelmann@mfgt.ch>)
 
-[Download Infoflyer 2026](https://drive.google.com/file/d/1XcPrqHb-h9FbZJPij-YWE33UDccuIwi1/view?usp=sharing)
+[Download Infoflyer 2027](https://drive.google.com/file/d/1gpFGFb-JnmpcPB93FHWLGGHAz3Ty9XIz/view?usp=sharing)
 
 \> [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
