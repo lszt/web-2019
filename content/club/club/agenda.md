@@ -6,6 +6,10 @@ image: /img/uploads/ausbildung_luftaufnahme.jpg
 description: Alle Daten für unsere Kurse und Veranstaltungen findest Du in unserer Agenda.
 buttons: []
 ---
+### 06.02.2027 | 09:00 | Infoanlass Flugschule MFGT
+
+Flugplatz Lommis | [Info's](/flugschule/schritte-richtung-cockpit/infoabend/) | [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
+
 ### 06. - 12.03.2027 | Schulungslager Biberach
 
 Flugplatz Biberach | [Info's](https://drive.google.com/file/d/1kqqfjItJ3j4bGleuN8giUi6oJV1SNfoB/view?usp=sharing)
