@@ -7,6 +7,6 @@ positionx: 50
 positiony: 50
 description: >-
   Die MFGT wünscht euch allen frohe und besinnliche Festtage und einen guten
-  Rutsch in's 2027.
+  Rutsch ins 2027.
 ---
 
