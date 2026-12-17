@@ -22,6 +22,10 @@ MZH Lommis
 
 Flugplatz Lommis
 
+### 17.04.2027 | 09:00 | Infoanlass Flugschule MFGT
+
+Flugplatz Lommis | [Info's](/flugschule/schritte-richtung-cockpit/infoabend/) | [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
+
 ### 28.05. - 06.06.2027 | Fly-Away 1/2027
 
 Expedition Afrika – Marokko | [Anmeldung](https://xoyondo.com/dp/s6t8kr3p9f5htsr)
@@ -34,9 +38,17 @@ Flugplatz Lommis | [Info's](https://drive.google.com/file/d/1ZAZSq9NEegtRcDHZZFo
 
 Flugplatz Lommis
 
+### 04.09.2027 | 09:00 | Infoanlass Flugschule MFGT
+
+Flugplatz Lommis | [Info's](/flugschule/schritte-richtung-cockpit/infoabend/) | [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
+
 ### 23.09. - 26.09.2027 | Fly-Away 2/2027
 
 Kroatien | [Anmeldung](https://xoyondo.com/dp/v5bvkywtd6vrd7o)
+
+### 20.11.2027 | 09:00 | Infoanlass Flugschule MFGT
+
+Flugplatz Lommis | [Info's](/flugschule/schritte-richtung-cockpit/infoabend/) | [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSd3JpxXrOxj7fl_Zm0az8h-jQsAsB1TOEE2-HsOPYoi29qRUw/viewform)
 
 <hr>
 
