@@ -8,6 +8,8 @@ positiony: 50
 description: Bericht zur MFGT Expedition Nordkap 2026 mit einem Video von Franziska Düring.
 buttons:
   - title: bericht
-    url: /club/berichte/fly-away-nordkap-2026
+    url: >-
+      https://drive.google.com/file/d/1FIoWoiOzTYaWXH8TAgmFNnSCD6g6_Z0G/view?usp=sharing
+  - title: video
 ---
 
