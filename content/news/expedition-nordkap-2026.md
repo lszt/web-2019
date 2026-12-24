@@ -11,5 +11,7 @@ buttons:
     url: >-
       https://drive.google.com/file/d/1FIoWoiOzTYaWXH8TAgmFNnSCD6g6_Z0G/view?usp=sharing
   - title: video
+    url: >-
+      https://drive.google.com/file/d/1GzQZMo-q-0Lc0BsbyDS8v4lm0927dVti/view?usp=sharing
 ---
 
