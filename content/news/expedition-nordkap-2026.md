@@ -1,6 +1,6 @@
 ---
 title: Expedition Nordkap 2026
-date: '2026-12-24T12:23:20+01:00'
+date: '2026-12-23T12:23:20+01:00'
 draft: false
 image: /img/uploads/nordkap_2026.jpeg
 positionx: 50
