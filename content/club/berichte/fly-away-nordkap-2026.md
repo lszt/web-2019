@@ -6,7 +6,7 @@ weight: '1'
 image: /img/uploads/nordkap_2026.jpeg
 description: Bericht zur MFGT Expedition Nordkap 2026 mit einem Video von Franziska Düring.
 buttons:
-  - cta: true
+  - cta: false
     title: video
     url: >-
       https://drive.google.com/file/d/1GzQZMo-q-0Lc0BsbyDS8v4lm0927dVti/view?usp=sharing
