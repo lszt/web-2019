@@ -8,6 +8,6 @@ positiony: 50
 description: Bericht und Video zur Expedition Nordkap 2026 der MFGT
 buttons:
   - title: mehr
-    url: /club-berichte/entries/fly-away-nordkap-2026
+    url: /club-berichte/fly-away-nordkap-2026
 ---
 
