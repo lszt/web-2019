@@ -1,6 +1,6 @@
 ---
 title: Frohe Festtage
-date: '2026-12-17T16:42:20+01:00'
+date: '2026-12-24T04:42:20+01:00'
 draft: false
 image: /img/uploads/weihnachten.jpg
 positionx: 50
